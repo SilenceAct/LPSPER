@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use LPSPER, please cite the associated paper."
+title: "LPSPER: Low-rank Preserved Selective Projection with Embedding Regression"
+type: software
+authors:
+  - family-names: Deng
+    given-names: Yang-Jun
+  - family-names: Zhang
+    given-names: Tao
+  - family-names: Ren
+    given-names: Longfei
+  - family-names: Li
+    given-names: Heng-Chao
+  - family-names: Du
+    given-names: Qian
+year: 2025
+license: MIT
+preferred-citation:
+  type: article
+  title: "Feature Selective Projection Learning via Low-Rank Embedding Regression for Feature Dimensionality Reduction of Hyperspectral Images"
+  authors:
+    - family-names: Deng
+      given-names: Yang-Jun
+    - family-names: Zhang
+      given-names: Tao
+    - family-names: Ren
+      given-names: Longfei
+    - family-names: Li
+      given-names: Heng-Chao
+    - family-names: Du
+      given-names: Qian
+  journal: "IEEE Sensors Journal"
+  volume: 25
+  issue: 21
+  start: 40020
+  end: 40035
+  year: 2025
+  doi: 10.1109/JSEN.2025.3612145
